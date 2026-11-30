@@ -145,3 +145,4 @@
 - 2026-11-30 19:19 UTC: equity stale (last 17:49Z, ~90 min), no run active; dispatch of paper.yml was blocked by this session's permission check (not a GitHub error), so no run started. Not retried. ALERT sent: watchdog dispatch blocked.
 - 2026-11-30 19:52 UTC: equity stale (last 17:49Z, ~2h), no run active; dispatched paper.yml run 46499334436 -> success, new row 2026-11-30T19:49:08Z. Recovered after the 19:19 blocked dispatch. No alert (quiet hours).
 - 2026-11-30 21:19 UTC: equity stale (last 19:49Z, ~90 min), no run active; dispatched paper.yml run 46515473550 -> success, new row 2026-11-30T21:19:24Z. No alert.
+- 2026-11-30 22:49 UTC: equity stale (last 21:19Z, ~90 min), no run active; dispatched paper.yml run 46530859627 -> success, new row 2026-11-30T22:49:39Z. No alert (quiet hours).
