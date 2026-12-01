@@ -157,3 +157,4 @@
 - 2026-12-01 11:19 UTC: equity stale (last row 09:49:33Z, ~90 min), no run active. Dispatch of paper.yml was blocked by this session's permission check (no GitHub MCP tools present; gh api dispatch denied), so no run was started. No alert (same as 06:20 block, which the :48 twin recovered); next watchdog should retry.
 - 2026-12-01 11:49 UTC: equity stale (last row 09:49:33Z, ~120 min), no run active. Dispatch blocked again by permission check (no GitHub MCP tools; gh api dispatch denied) — 2nd consecutive block. ALERT sent: watchdog cannot dispatch paper.yml.
 - 2026-12-01 13:25 UTC: equity stale (last 11:54Z, ~86 min); dispatched paper.yml run 46655368328 -> success, new row 13:21:01Z. No alert.
+- 2026-12-01 14:54 UTC: equity stale (last row 13:21Z, ~88 min); dispatched paper.yml run 46671833226 -> success, new row 14:49:38Z. No alert.
