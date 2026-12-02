@@ -175,3 +175,4 @@
 - 2026-12-02 11:23 UTC: equity stale 89m (last 09:49Z; 10:10 schedule run skipped by 50-min guard); dispatched paper run 46869989933 -> success, new row 11:19:10Z. No alert.
 - 2026-12-02 12:56 UTC: equity stale ~91m (last 11:19:10Z, no run active; 12:xx schedule skipped); dispatched paper run 46885302008 -> success, new row 12:51:24Z. No alert.
 - 2026-12-02 14:20 UTC: equity stale ~87m (last 12:51:24Z, no run active); dispatched paper run 46901173237 -> success, new row 14:19:15Z. No alert.
+- 2026-12-02 15:50 UTC: equity stale ~91m (last 14:19:15Z, no run active; latest 46901173237 success). Dispatch refused by permission check (gh api POST denied; no GitHub MCP tools in session). No run triggered. Alert sent (dispatch blocked).
