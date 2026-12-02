@@ -170,3 +170,4 @@
 - 2026-12-02 05:49 UTC: equity stale (last row 04:19:30Z, ~90 min), no run active; dispatched paper.yml run 46819932156 -> success, new row 2026-12-02T05:49:36Z. No alert.
 - 2026-12-02 07:18 UTC: equity stale (last row 05:49:36Z, ~89 min), no run active; dispatched paper.yml run 46831634158 -> success, new row 2026-12-02T07:19:01Z. No alert.
 - 2026-12-02 08:50 UTC: equity stale (last row 07:19:01Z, ~90 min); could NOT check runs or dispatch: GitHub MCP actions tools absent from this session and gh api refused. No action taken; relying on :18 twin. Alerted (watchdog tooling).
+- 2026-12-02 09:18 UTC: equity stale (last row 07:19:01Z, ~119 min), no run active (latest 46831634158 success). Dispatch refused by permission check (gh api POST denied; no GitHub MCP tools). No action taken. Alert suppressed (same cause alerted 08:50).
