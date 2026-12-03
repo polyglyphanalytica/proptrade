@@ -187,3 +187,4 @@
 - 2026-12-03T02:23Z: equity stale (last 00:49Z, ~89 min); dispatched paper.yml run 47018682503 -> success, new row 02:18:57Z. No alert.
 - 2026-12-03T03:50Z: equity stale ~90m (last 02:18:57Z, no run active; latest 47018682503 success). Dispatched paper.yml run 47030592765 via gh api REST -> success, new row 2026-12-03T03:49:42Z. No alert (quiet hours, recovered).
 - 2026-12-03 05:24 UTC — equity stale (last row 03:49Z, ~89 min). Dispatched paper.yml run 47041669382 → success; new row 05:19:04Z. No alert.
+- 2026-12-03 06:52 UTC: equity stale ~93m (last row 05:19:04Z, no run active; latest 47041669382 success). Dispatch NOT sent: this session has no GitHub MCP tools and gh api dispatch was blocked by permission check. No alert (quiet hours); twin watchdog at :18 should retry.
