@@ -193,3 +193,4 @@
 - 2026-12-03 10:24 UTC: equity stale ~89m (last row 08:49:43Z, no run active; latest 47070058009 success). Dispatched paper.yml run 47084821384 via gh api REST -> success, new row 2026-12-03T10:19:12Z. No alert (recovered).
 - 2026-12-03 11:49 UTC: equity stale ~90m (last row 10:19:12Z, no run active; latest 47084821384 success). Dispatched paper.yml run 47099671024 via gh api REST -> success, new row 2026-12-03T11:49:56Z. No alert (recovered).
 - 2026-12-03 13:26 UTC: equity stale ~90m (last 11:49:56Z; 12:37 scheduled run skipped under 50-min rule). Dispatched paper.yml run 47114547602 → success, fresh row written. Recovered.
+- 2026-12-03 14:56 UTC: equity stale ~89m (last 13:19:56Z, no run active; latest 47114547602 success). Dispatched paper.yml run 47131052293 via gh api REST -> success, new row 2026-12-03T14:49:09Z. No alert (recovered).
