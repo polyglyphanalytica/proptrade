@@ -207,3 +207,4 @@
 - 2026-12-04 07:18 UTC: equity stale (last 05:49:05Z, ~89 min, no run active). Dispatched paper.yml run 47288193870 via gh api REST -> success, new equity row 07:19:04Z. No alert.
 - 2026-12-04 09:48 UTC: equity stale (last 08:10:39Z, ~98 min, no run active; latest 47295242394 success). Dispatched paper.yml run 47310017579 via gh api REST -> success, new equity row 09:48:56Z. No alert.
 - 2026-12-04 11:24 UTC: equity stale (last 09:48:56Z, ~90 min, no run active; latest 47310017579 success). Dispatched paper.yml run 47324077351 via gh api REST -> success, new equity row 11:18:59Z. No alert.
+- 2026-12-04 12:50 UTC: equity stale (last 11:18:59Z, ~91 min, no run active; latest 47324077351 success). Dispatched paper.yml run 47337996277 via gh api REST -> success, new equity row 12:50:37Z. No alert.
