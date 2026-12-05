@@ -221,3 +221,4 @@
 - 2026-12-05T07:23Z: equity stale (last 05:49Z, ~89 min; scheduled run 47487363292 at 06:08 succeeded with no new row). Dispatched paper.yml run 47493430749 -> success, new row 2026-12-05T07:19:18Z. No alert.
 - 2026-12-05 08:53 UTC: equity stale (last 07:19Z, 89 min). Dispatched paper.yml run 47501012580 -> success, new row 08:49:01Z. Recovered, no alert.
 - 2026-12-05T10:22Z: equity stale (last 08:49Z, ~89 min, no run active). Dispatched paper.yml run 47508706457 -> success, new row 2026-12-05T10:18:55Z. No alert.
+- 2026-12-05 11:52 UTC: equity stale (last 10:18:55Z, ~90 min), no run active; dispatched paper.yml run 47516378299 -> success, new row 11:49:05Z. No alert.
